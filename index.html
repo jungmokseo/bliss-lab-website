@@ -133,12 +133,15 @@ nav.scrolled { background: rgba(255,255,255,0.96); box-shadow: 0 1px 16px rgba(0
   font-size: clamp(2.8rem, 5vw, 4.2rem);
   font-weight: 800; line-height: 1.08;
   letter-spacing: -0.025em; margin-bottom: 28px;
+  text-wrap: balance;
 }
 .hero h1 em { font-style: italic; font-weight: 400; color: var(--accent); }
 .hero-desc {
   font-size: 1.05rem; color: var(--text-secondary);
   line-height: 1.75; max-width: 500px; margin-bottom: 40px;
+  text-wrap: pretty;
 }
+.hero-text { text-align: left; }
 .hero-actions { display: flex; gap: 16px; align-items: center; }
 .btn-primary {
   display: inline-flex; align-items: center; gap: 10px;
@@ -870,6 +873,10 @@ footer { padding: 36px 0; border-top: 1px solid var(--border-light); }
 .footer-links a:hover { color: var(--accent); }
 
 /* ========== RESPONSIVE ========== */
+@media (min-width: 1025px) {
+  .hero h1 { font-size: clamp(2.5rem, 4vw, 3.375rem); }
+  .hero h1 > span, .hero h1 > em { display: block; }
+}
 @media (max-width: 1024px) {
   .hero { grid-template-columns: 1fr; min-height: auto; padding-top: calc(var(--nav-height) + 40px); padding-right: var(--gutter); }
   .hero-visual { min-height: 50vh; border-radius: 16px; margin-top: 32px; }
@@ -921,7 +928,7 @@ footer { padding: 36px 0; border-top: 1px solid var(--border-light); }
   section { padding: 72px 0; }
 }
 @media (max-width: 480px) {
-  .hero h1 { font-size: 1.9rem; }
+  .hero h1 { font-size: clamp(1.65rem, 7.8vw, 1.9rem); }
   .hero-actions { flex-direction: column; align-items: flex-start; }
   .hl-content { padding: 32px 24px; }
   .member-grid { grid-template-columns: 1fr 1fr; gap: 16px; }
@@ -973,8 +980,12 @@ footer { padding: 36px 0; border-top: 1px solid var(--border-light); }
 <section class="hero">
   <div class="hero-text" lang="en">
     <div class="hero-label reveal">BioLogical Interfaces and Sensor Systems</div>
-    <h1 class="reveal reveal-d1">Electronic Device Packaging and <em>Stretchable Circuits</em></h1>
-    <p class="hero-desc reveal reveal-d2">At Yonsei University’s School of Electrical and Electronic Engineering, BLISS Lab studies interconnects, material bonding and encapsulation for wearable sensors and implantable electronics.</p>
+    <h1 class="reveal reveal-d1">
+      <span>Engineering the Future of</span>
+      <em>Electronic Device Packaging</em>
+      <span>and Stretchable Circuits</span>
+    </h1>
+    <p class="hero-desc reveal reveal-d2">At Yonsei University’s School of Electrical and Electronic Engineering, we study interconnects, bonding and encapsulation for wearable sensors and implantable electronics.</p>
     <div class="hero-actions reveal reveal-d3">
       <a href="#highlights" class="btn-primary" data-kr="Highlights <i class='fas fa-arrow-right'></i>" data-en="Highlights <i class='fas fa-arrow-right'></i>">Highlights <i class="fas fa-arrow-right"></i></a>
       <a href="#contact" class="btn-outline" data-kr="Join Us" data-en="Join Us">Join Us</a>
