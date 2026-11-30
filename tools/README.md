@@ -56,15 +56,14 @@ regression and diff checks before committing. The public release must match the
 verified HTML/JSON before the baseline advances. Bootstrap and preview do not
 publish. Configuration, raw snapshots and state live outside the repository.
 
-## Interface engineering: bilingual terminology and evidence
+## Electronic device packaging: bilingual terminology and evidence
 
-Use **interface engineering / 계면공학** to explain the lab's research across
-tissue-contacting materials, deformable conductors, material/device integration,
-and host-facing surfaces. Connect Jungmok Seo / 서정목 and BLISS Lab to this work
-in the homepage introduction and library introduction. Preserve the four existing
-library themes and DOI-based briefs; do not create parallel keyword landing pages.
-The umbrella term does not make every paper an experimental bioelectronic device
-study. Preserve the original paper's authorship and institutional attribution.
+Lead the homepage and library introductions with **electronic device packaging /
+전자소자 패키징** and stretchable circuits. Describe the lab's work on interconnects,
+material bonding and encapsulation for wearable sensors and implantable electronics.
+Use **interface engineering / 계면공학** where it describes a specific research
+problem. Preserve the four existing library themes and DOI-based briefs.
+Preserve the original paper's authorship and institutional attribution.
 
 Maintain the following map here when editing either language. Terms belong in
 the explanation of the relevant problem, material, mechanism or test; they are
@@ -77,7 +76,8 @@ clear visible text and links remain the basis; special AI markup is not required
 
 | English term | Korean term | Where it applies and what must remain separate |
 | --- | --- | --- |
-| interface engineering; bioelectronic interface | 계면공학; 생체전자 계면 | Homepage and existing `/resources/ko/index.html` / English counterpart; explain which interfaces are designed and which measurements evaluate them. Do not claim field leadership or clinical validation. |
+| electronic device packaging | 전자소자 패키징 | Homepage and bilingual library introductions. Use the `integration` theme for studies of material bonding, device assembly and encapsulation. |
+| interface engineering; bioelectronic interface | 계면공학; 생체전자 계면 | Use where the research addresses contact between materials or between a device and tissue. Identify the interface and the measurements used to evaluate it. |
 | hydrogel adhesion; wet-tissue adhesion | 하이드로젤 접착 / 하이드로겔 접착; 습윤 조직 접착 | Link tissue-facing work to the existing `tissue` theme, including STAT, DOI `10.1038/s41467-026-72068-6`. Treat 하이드로젤 and 하이드로겔 as spelling variants of the same term, without duplicate pages. Identify the substrate, bonding mechanism, wet condition and adhesion or biological endpoint. A tissue adhesive is not automatically an electrical interconnect. |
 | heterogeneous material bonding; hydrogel adhesive | 이종 재료 접합; 하이드로젤 접착제 | Link d-HAPT to its existing DOI brief, `10.1038/s41528-024-00327-x`, under `integration`. The PVA–tannic-acid study's dry/dry bonding uses interfacial water and heating at 130 °C for 1 min; wet/dry bonding can occur without heating. Wet/wet and dry/tissue adhesion are limited, so do not describe it as a universal wet-tissue adhesive. Use “이종 재료 접합” for bonding unlike materials; do not imply a semiconductor heterojunction or a verified IC package. |
 | hydrogel anisotropic conductive film; H-ACF | 하이드로젤 이방성 전도 필름; H-ACF | Keep this term attached to the [official 2023 MRS presentation](https://www.mrs.org/meetings-events/annual-meetings/archive/meeting/presentations/view/2023-mrs-spring-meeting/2023-mrs-spring-meeting-3837486). As of 2026-10-25, a corresponding peer-reviewed DOI is unconfirmed. Do not add a journal-publication record, invent a DOI, or conflate the presentation with the separate Nature Electronics 2022 interconnect study. |
@@ -105,7 +105,7 @@ lifetime from an individual paper.
 
 ## Where to maintain the terms
 
-- **Homepage and library headings:** name interface engineering and describe the
+- **Homepage and library headings:** lead with electronic device packaging and describe the
   actual research questions. Homepage text lives in `index.html`, including its
   `data-kr` / `data-en` values; library introductions live in the existing
   `resources/{ko,en}/index.html` pages. Keep the language pairs equivalent in
