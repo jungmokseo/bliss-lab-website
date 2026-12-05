@@ -19,22 +19,22 @@
           "src": "images/news/mrs-fall-2026-hyein-ham.jpg",
           "caption": "함혜인 · 구두 발표",
           "captionEn": "Hyein Ham · Oral",
-          "width": 960,
-          "height": 1280
+          "width": 1280,
+          "height": 800
         },
         {
           "src": "images/news/mrs-fall-2026-siyeon-park.jpg",
           "caption": "박시연 · 구두 발표",
           "captionEn": "Siyeon Park · Oral",
           "width": 1280,
-          "height": 960
+          "height": 800
         },
         {
           "src": "images/news/mrs-fall-2026-yunmin-jung.jpg",
           "caption": "정윤민 · 포스터 발표",
           "captionEn": "Yunmin Jung · Poster",
-          "width": 864,
-          "height": 1152
+          "width": 1280,
+          "height": 800
         }
       ]
     },
