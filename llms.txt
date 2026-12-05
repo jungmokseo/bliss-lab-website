@@ -3,7 +3,7 @@
 > BLISS Lab (BioLogical Interfaces and Sensor Systems) is a research group in the School of Electrical and Electronic Engineering at Yonsei University, Seoul, Korea, led by Jungmok Seo (서정목), Associate Professor · Principal Investigator. The lab studies electronic device packaging (전자소자 패키징) and stretchable circuits for wearable sensors and implantable electronics. Its research includes interconnects, material bonding, encapsulation, hydrogel adhesion and antifouling or lubricated surfaces. The library distinguishes material tests, device demonstrations, reviews and preclinical evaluations.
 
 - Principal investigator: Jungmok Seo (서정목), ORCID https://orcid.org/0000-0002-8898-044X, Google Scholar https://scholar.google.com/citations?user=kl7IdKgAAAAJ
-- Publications listed on the site: 102 (numbered #1–#102, newest first)
+- Publications listed on the site: 103 (numbered #1–#103, newest first)
 - Patent records listed on the site: 37; bilingual titles, inventors, numbers and application/grant status: https://bliss.yonsei.ac.kr/#patentSection
 - Current members listed: 20; alumni listed: 16
 
@@ -20,6 +20,7 @@
 - [Biological responses and surface design](https://bliss.yonsei.ac.kr/resources/en/themes/host.html)
 
 ## Recent publications
+- #103 Low-Temperature Inorganic–Organic Hybrid Barrier with a Self-Replenishing Lubricant Interface for Reliable Flexible Electronics — Small, Accepted (2026).
 - #102 Synergistic Mechano-Fluidic Self-Fusion of Poly(Vinyl Alcohol)-Modified Liquid-Metal Particles for Post-Treatment-Free Soft Electronics — Advanced Science, e78062 (2026). DOI: 10.1002/advs.78062. Summary: https://bliss.yonsei.ac.kr/resources/en/papers/advs-78062.html
 - #101 Bridging IC chips and deformable circuits: A packaging framework for high-density soft electronics — Materials Science and Engineering R: Reports, 171, 101285 (2026). DOI: 10.1016/j.mser.2026.101285. Summary: https://bliss.yonsei.ac.kr/resources/en/papers/mser-2026-101285.html
 - #100 Advances in Wearable Thermoelectric Devices: Strategies for Enhancing Wearability and Performance — Small Science, 6(9), e70402 (2026). DOI: 10.1002/smsc.70402. Summary: https://bliss.yonsei.ac.kr/resources/en/papers/smsc-70402.html
@@ -31,7 +32,6 @@
 - #94 Disposable Endoscope Cap Maintaining Clear Surgical Visualization under Fogging and Fouling — ACS Applied Materials & Interfaces, 18(25), 34821-34834 (2026). DOI: 10.1021/acsami.6c04312. Summary: https://bliss.yonsei.ac.kr/resources/en/papers/acsami-6c04312.html
 - #93 Quinone-mediated, tissue-adaptive double-network hydrogel for instant hemostasis and wet-tissue adhesion — Nature Communications, 17, 5526 (2026). DOI: 10.1038/s41467-026-72068-6. Summary: https://bliss.yonsei.ac.kr/resources/en/papers/s41467-026-72068-6.html
 - #92 Slippery dopamine–fluoropolymer hybrid surface for improving biliary stent longevity — Bioactive Materials, 61, 210 - 228 (2026). DOI: 10.1016/j.bioactmat.2026.02.003. Summary: https://bliss.yonsei.ac.kr/resources/en/papers/bioactmat-2026-02-003.html
-- #91 Ion‑Mediated Structural Engineering of Hydrogel Interfaces for Tunable Mechanical and Analyte Diffusion Properties in Electrochemical Biosensors — Advanced Materials, 38(19), e15767 (2026). DOI: 10.1002/adma.202515767. Summary: https://bliss.yonsei.ac.kr/resources/en/papers/adma-202515767.html
 
 ## Data
 - [Publication catalogue (JSON)](https://bliss.yonsei.ac.kr/resources/data/publications.json): number, title, authors, journal, year, DOI, slug, summary page URL (resources/{en,ko}/papers/<slug>.html), theme, summary and source scope (English and Korean)

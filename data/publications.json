@@ -1,6 +1,15 @@
 {
   "publications": [
     {
+      "number": 103,
+      "year": 2026,
+      "title": "Low-Temperature Inorganic–Organic Hybrid Barrier with a Self-Replenishing Lubricant Interface for Reliable Flexible Electronics",
+      "authors": "<strong>Yejin Jo</strong><sup>†</sup>, <strong>Jangho Kim</strong><sup>†</sup>, Seung Min Lee<sup>†</sup>, <strong>Yunmin Jung</strong>, <strong>Siyeon Park</strong>, <strong>Kijun Park</strong>, Min-Gon Shin, <strong>Soo A Kim</strong>, Jae-Min Myoung, Su Ryon Shin, Hyun Jae Kim<sup>*</sup>, <strong>Jungmok Seo</strong><sup>*</sup>",
+      "journal": "Small, Accepted (2026)",
+      "image": null,
+      "link": ""
+    },
+    {
       "number": 102,
       "year": 2026,
       "title": "Synergistic Mechano-Fluidic Self-Fusion of Poly(Vinyl Alcohol)-Modified Liquid-Metal Particles for Post-Treatment-Free Soft Electronics",

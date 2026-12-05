@@ -1,6 +1,60 @@
 {
   "news": [
     {
+      "title": "BLISS Lab 학생 4명, 2026 MRS 추계학술대회에서 발표",
+      "titleEn": "Four BLISS Lab Students Present at the 2026 MRS Fall Meeting",
+      "slug": "bliss-mrs-fall-meeting-2026",
+      "date": "2026-12-05",
+      "month": "Dec 2026",
+      "categories": [
+        "Event"
+      ],
+      "summary": "BLISS Lab 학생 4명이 미국 보스턴에서 11월 29일부터 12월 4일까지(현지시간) 열린 2026 MRS Fall Meeting & Exhibit에서 연구 결과를 발표했습니다. 김찬수·함혜인·박시연 학생은 각각 액체금속 잉크, 착용형 체온 조절용 하이드로겔 계면, 신축성 시냅스 트랜지스터 배열을 주제로 구두 발표했습니다. 정윤민 학생은 두 가지 약물의 전달을 제어하는 착용형 패치를 포스터로 발표했습니다.",
+      "summaryEn": "Four BLISS Lab students presented at the 2026 MRS Fall Meeting & Exhibit in Boston, held November 29–December 4 (local time). Chansoo Kim, Hyein Ham, and Siyeon Park gave oral presentations on liquid metal inks, a hydrogel interface for wearable thermoregulation, and a stretchable synaptic transistor array, respectively. Yunmin Jung presented a poster on a wearable patch for controlled delivery of two drugs.",
+      "thumbnail": "images/news/mrs-fall-2026-chansoo-kim.jpg",
+      "contentImage": null,
+      "preservePhotoFraming": true,
+      "photos": [
+        {
+          "src": "images/news/mrs-fall-2026-hyein-ham.jpg",
+          "caption": "함혜인 · 구두 발표",
+          "captionEn": "Hyein Ham · Oral",
+          "width": 960,
+          "height": 1280
+        },
+        {
+          "src": "images/news/mrs-fall-2026-siyeon-park.jpg",
+          "caption": "박시연 · 구두 발표",
+          "captionEn": "Siyeon Park · Oral",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "src": "images/news/mrs-fall-2026-yunmin-jung.jpg",
+          "caption": "정윤민 · 포스터 발표",
+          "captionEn": "Yunmin Jung · Poster",
+          "width": 864,
+          "height": 1152
+        }
+      ]
+    },
+    {
+      "title": "조예진 학생 공동 제1저자 논문 Small 게재 승인",
+      "titleEn": "Paper Co-First-Authored by Yejin Jo Accepted in Small",
+      "slug": "yejin-jo-small-hybrid-barrier-20261204",
+      "date": "2026-12-04",
+      "month": "Dec 2026",
+      "categories": [
+        "Publication"
+      ],
+      "summary": "조예진 학생이 공동 제1저자로 참여한 논문 ‘Low-Temperature Inorganic–Organic Hybrid Barrier with a Self-Replenishing Lubricant Interface for Reliable Flexible Electronics’이 12월 4일 Small에 게재 승인됐습니다. 연구팀은 유연 전자소자를 보호하기 위해 윤활제가 자체 보충되는 계면을 갖춘 저온 공정 무기·유기 복합 봉지층을 개발했습니다.",
+      "summaryEn": "The paper “Low-Temperature Inorganic–Organic Hybrid Barrier with a Self-Replenishing Lubricant Interface for Reliable Flexible Electronics,” co-first-authored by Yejin Jo, was accepted for publication in Small on December 4. The team developed a low-temperature inorganic–organic encapsulation barrier with a self-replenishing lubricant interface to protect flexible electronic devices.",
+      "thumbnail": "images/team/jo-yejin.jpg",
+      "contentImage": null,
+      "preservePhotoFraming": true,
+      "journal": "Small"
+    },
+    {
       "title": "손가영 학생, 한국바이오칩학회 Young Pioneers 최우수 구두 발표상 수상",
       "titleEn": "Kayoung Son Receives the Young Pioneers Best Oral Presentation Award at the Korean BioChip Society Fall Meeting",
       "slug": "kayoung-son-kbcs-young-pioneers-20261125",

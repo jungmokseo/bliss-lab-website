@@ -275,7 +275,7 @@ def render_news(news, limit=20):
                                  for photo in photos)
         parts.append(f'<li><time datetime="{esc(n.get("date"))}">{esc(n.get("date"))}</time> — <strong>{esc(title)}</strong>'
                      + (f'. {esc(summ)}' if summ else '')
-                     + (f' <a href="{esc(n["thumbnail"])}">Group photo</a> · {photo_links}' if photo_links else '')
+                     + (f' <a href="{esc(n["thumbnail"])}">Lead photo</a> · {photo_links}' if photo_links else '')
                      + '</li>')
     parts.append('</ul></noscript>')
     return ''.join(parts)
