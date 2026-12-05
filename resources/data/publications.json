@@ -1648,6 +1648,22 @@
     "source_scope": "This summary is based on the full text, Experimental Section and figure legends of the open-access article (PMC13643113). The supporting information, videos and source data were not reviewed."
   },
   {
+    "number": 103,
+    "language": "en",
+    "title": "Low-Temperature Inorganic–Organic Hybrid Barrier with a Self-Replenishing Lubricant Interface for Reliable Flexible Electronics",
+    "authors": "Yejin Jo†, Jangho Kim†, Seung Min Lee†, Yunmin Jung, Siyeon Park, Kijun Park, Min-Gon Shin, Soo A Kim, Jae-Min Myoung, Su Ryon Shin, Hyun Jae Kim*, Jungmok Seo*",
+    "journal": "Small, Accepted (2026)",
+    "year": 2026,
+    "doi": "",
+    "slug": "small-dloe-flexible-electronics",
+    "url": "https://bliss.yonsei.ac.kr/resources/en/papers/small-dloe-flexible-electronics.html",
+    "theme": "integration",
+    "jungmok_seo_author_role": "confirmed_corresponding",
+    "source_level": "full_text",
+    "summary": "For flexible electronic packaging, the authors combined a moisture barrier with a silicone-oil-retaining surface. Lubricant coverage recovered within 340 s after local abrasion, and encapsulated electrodes maintained a leakage current of approximately 10⁻¹⁰ A for more than 20 h in phosphate-buffered saline at 85 °C.",
+    "source_scope": "Based on the main text and Figures 1–6 of the manuscript accepted by Small."
+  },
+  {
     "number": 1,
     "language": "ko",
     "title": "Effects of H2 ambient annealing in fully 002-textured ZnO:Ga thin films grown on glass substrates using RF magnetron co-sputter deposition",
@@ -3262,5 +3278,21 @@
     "source_level": "full_text",
     "summary": "분사 인쇄 중 전도성을 띠는 PVA 개질 액체금속 입자 잉크로, 후처리 없이 1.5 × 10^6 S m−1의 전도도와 200% 이상 변형에서 전기적 연속성을 보였습니다.",
     "source_scope": "이 해설은 공개 논문(PMC13643113)의 본문, Experimental Section, 그림 설명을 바탕으로 작성했습니다. 보충자료, 동영상, 원자료는 검토하지 않았습니다."
+  },
+  {
+    "number": 103,
+    "language": "ko",
+    "title": "Low-Temperature Inorganic–Organic Hybrid Barrier with a Self-Replenishing Lubricant Interface for Reliable Flexible Electronics",
+    "authors": "Yejin Jo†, Jangho Kim†, Seung Min Lee†, Yunmin Jung, Siyeon Park, Kijun Park, Min-Gon Shin, Soo A Kim, Jae-Min Myoung, Su Ryon Shin, Hyun Jae Kim*, Jungmok Seo*",
+    "journal": "Small, Accepted (2026)",
+    "year": 2026,
+    "doi": "",
+    "slug": "small-dloe-flexible-electronics",
+    "url": "https://bliss.yonsei.ac.kr/resources/ko/papers/small-dloe-flexible-electronics.html",
+    "theme": "integration",
+    "jungmok_seo_author_role": "confirmed_corresponding",
+    "source_level": "full_text",
+    "summary": "유연 전자소자의 수분 차단막에 실리콘 오일을 보유하는 표면층을 결합했습니다. 마찰로 일부 제거된 윤활제는 340초 이내에 다시 표면을 덮었고, 85 °C 인산완충식염수에서 봉지한 전극의 누설전류는 20시간 넘게 약 10⁻¹⁰ A를 유지했습니다.",
+    "source_scope": "Small 게재 승인 원고의 본문과 그림 1–6을 바탕으로 작성했습니다."
   }
 ]

@@ -20,7 +20,7 @@
 - [Biological responses and surface design](https://bliss.yonsei.ac.kr/resources/en/themes/host.html)
 
 ## Recent publications
-- #103 Low-Temperature Inorganic–Organic Hybrid Barrier with a Self-Replenishing Lubricant Interface for Reliable Flexible Electronics — Small, Accepted (2026).
+- #103 Low-Temperature Inorganic–Organic Hybrid Barrier with a Self-Replenishing Lubricant Interface for Reliable Flexible Electronics — Small, Accepted (2026). Summary: https://bliss.yonsei.ac.kr/resources/en/papers/small-dloe-flexible-electronics.html
 - #102 Synergistic Mechano-Fluidic Self-Fusion of Poly(Vinyl Alcohol)-Modified Liquid-Metal Particles for Post-Treatment-Free Soft Electronics — Advanced Science, e78062 (2026). DOI: 10.1002/advs.78062. Summary: https://bliss.yonsei.ac.kr/resources/en/papers/advs-78062.html
 - #101 Bridging IC chips and deformable circuits: A packaging framework for high-density soft electronics — Materials Science and Engineering R: Reports, 171, 101285 (2026). DOI: 10.1016/j.mser.2026.101285. Summary: https://bliss.yonsei.ac.kr/resources/en/papers/mser-2026-101285.html
 - #100 Advances in Wearable Thermoelectric Devices: Strategies for Enhancing Wearability and Performance — Small Science, 6(9), e70402 (2026). DOI: 10.1002/smsc.70402. Summary: https://bliss.yonsei.ac.kr/resources/en/papers/smsc-70402.html

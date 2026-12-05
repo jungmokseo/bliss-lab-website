@@ -2,6 +2,14 @@
 
 Source: https://bliss.yonsei.ac.kr/resources/en/publications.html. Principal investigator: Jungmok Seo (서정목), School of Electrical and Electronic Engineering, Yonsei University.
 
+## #103 Low-Temperature Inorganic–Organic Hybrid Barrier with a Self-Replenishing Lubricant Interface for Reliable Flexible Electronics
+- Authors: Yejin Jo†, Jangho Kim†, Seung Min Lee†, Yunmin Jung, Siyeon Park, Kijun Park, Min-Gon Shin, Soo A Kim, Jae-Min Myoung, Su Ryon Shin, Hyun Jae Kim*, Jungmok Seo*
+- Journal: Small, Accepted (2026)
+- Summary page: https://bliss.yonsei.ac.kr/resources/en/papers/small-dloe-flexible-electronics.html
+- Theme: Device integration and packaging
+- Summary: For flexible electronic packaging, the authors combined a moisture barrier with a silicone-oil-retaining surface. Lubricant coverage recovered within 340 s after local abrasion, and encapsulated electrodes maintained a leakage current of approximately 10⁻¹⁰ A for more than 20 h in phosphate-buffered saline at 85 °C.
+- Source scope: Based on the main text and Figures 1–6 of the manuscript accepted by Small.
+
 ## #102 Synergistic Mechano-Fluidic Self-Fusion of Poly(Vinyl Alcohol)-Modified Liquid-Metal Particles for Post-Treatment-Free Soft Electronics
 - Authors: Keun-Young Yook, Sangwon Kim, Chansoo Kim, Minkyong Kang, Yurim Lee, Mido Kim, Kijun Park, Seung Yeop Han, Seung-Woo Cho, Gun-Hee Lee, Kayoung Son, Hanbit Jang, Tae Young Kim, Jungmok Seo
 - Journal: Advanced Science, e78062 (2026)

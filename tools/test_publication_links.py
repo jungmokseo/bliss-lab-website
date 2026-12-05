@@ -64,6 +64,17 @@ class BriefIdentityTests(unittest.TestCase):
             with self.subTest(link=link):
                 self.assertEqual(brief_slugs_by_number([{'number': 102, 'link': link}], self.catalogue), {})
 
+    def test_pre_doi_brief_requires_explicit_slug_and_matching_title(self):
+        title, slug = 'Accepted article', 'accepted-article'
+        entries = [dict(item, title=title) for item in catalogue_entry('', slug, 100)]
+        paper = {'link': '', 'number': 105, 'title': title, 'briefSlug': slug}
+        self.assertEqual(brief_slugs_by_number([paper], entries), {105: slug})
+        self.assertEqual(brief_slugs_by_number([dict(paper, briefSlug=None)], entries), {})
+        with self.assertRaises(ValueError):
+            brief_slugs_by_number([dict(paper, title='Different article')], entries)
+        with self.assertRaises(ValueError):
+            brief_slugs_by_number([paper], entries[:1])
+
     def test_doi_url_and_case_normalization(self):
         self.assertEqual(normalize_doi(' HTTPS://DX.DOI.ORG/10.1002%2FADVS.78062 '),
                          '10.1002/advs.78062')
@@ -140,7 +151,7 @@ class BriefIdentityTests(unittest.TestCase):
                     # Check the destination's declared identity, not its display number.
                     metadata = DoiMetadata()
                     metadata.feed(markup)
-                    self.assertEqual(metadata.values, [doi])
+                    self.assertEqual(metadata.values, [doi] if doi else [])
 
 
 if __name__ == '__main__':

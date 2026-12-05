@@ -102,7 +102,7 @@ def main():
         full += [f'## #{e["number"]} {e["title"]}',
                  f'- Authors: {e.get("authors", "")}',
                  f'- Journal: {e.get("journal", "")}',
-                 f'- DOI: https://doi.org/{e["doi"]}',
+                 *([f'- DOI: https://doi.org/{e["doi"]}'] if e.get('doi') else []),
                  f'- Summary page: {e.get("url", "")}',
                  f'- Theme: {THEMES.get(e.get("theme"), e.get("theme") or "")}',
                  f'- Summary: {e["summary"]}',

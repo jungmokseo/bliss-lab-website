@@ -59,7 +59,8 @@ class BriefMetadataTests(unittest.TestCase):
 
     def test_every_reviewed_brief_has_both_languages_and_a_homepage_publication(self):
         routes = brief_slugs_by_number(self.publications, self.catalogue)
-        count = len({normalize_doi(e['doi']) for e in self.catalogue})
+        count = len({e['slug'] for e in self.catalogue})
+        self.assertEqual(set(routes.values()), {e['slug'] for e in self.catalogue})
         self.assertGreater(count, 0)
         self.assertEqual(len(routes), count)
         self.assertEqual(len(self.catalogue), count * 2)
@@ -101,20 +102,25 @@ class BriefMetadataTests(unittest.TestCase):
                 self.assertEqual(len(articles), 1)
                 page, article = pages[0], articles[0]
                 doi = normalize_doi(entry['doi'])
-                doi_url = 'https://doi.org/' + doi
+                identity = ('https://doi.org/' + doi if doi else
+                            f'{SITE}/resources/en/papers/{entry["slug"]}.html#article')
                 self.assertEqual(page['@id'], entry['url'] + '#page')
                 self.assertEqual(page['url'], entry['url'])
                 self.assertEqual(page['inLanguage'], entry['language'])
                 self.assertNotIn('mainEntity', page)
-                self.assertEqual(article['@id'], doi_url)
-                self.assertEqual(article['url'], doi_url)
-                identifiers = as_list(article['identifier'])
+                self.assertEqual(article['@id'], identity)
+                if doi:
+                    self.assertEqual(article['url'], identity)
+                else:
+                    self.assertNotIn('url', article)
+                    self.assertEqual(article['creativeWorkStatus'], 'Accepted')
+                identifiers = as_list(article.get('identifier', []))
                 self.assertEqual([
                     normalize_doi(i.get('value')) for i in identifiers
                     if i.get('propertyID', '').upper() == 'DOI'
-                ], [doi])
-                self.assertIn({'@id': doi_url}, as_list(page['about']))
-                self.assertIn({'@id': doi_url}, as_list(page['citation']))
+                ], [doi] if doi else [])
+                self.assertIn({'@id': identity}, as_list(page['about']))
+                self.assertIn({'@id': identity}, as_list(page['citation']))
                 ids = [n['@id'] for n in metadata.nodes if '@id' in n]
                 self.assertEqual(len(ids), len(set(ids)))
 
@@ -131,7 +137,10 @@ class BriefMetadataTests(unittest.TestCase):
                 self.assertTrue(article.get('name'))
                 self.assertEqual(article['headline'], article['name'])
                 self.assertTrue(article.get('author'))
-                self.assertTrue(article.get('datePublished'))
+                if entry['doi']:
+                    self.assertTrue(article.get('datePublished'))
+                else:
+                    self.assertNotIn('datePublished', article)
                 self.assertTrue(article.get('isPartOf'))
                 for image in as_list(page.get('image', [])):
                     self.assertEqual(image['@type'], 'ImageObject')

@@ -272,7 +272,8 @@ def check():
             if not os.path.exists(os.path.join(RES, lang, 'papers', f'{e["slug"]}.html')):
                 problems.append(f'missing {lang}/papers/{e["slug"]}.html')
     for lang in LANGS:
-        for n in slugs:
+        # Only numbers in the October 2026 migration have frozen aliases.
+        for n in range(1, 103):
             p = os.path.join(RES, lang, 'papers', f'{n:03d}.html')
             if not is_stub(p):
                 problems.append(f'{lang}/papers/{n:03d}.html is not a stub')
